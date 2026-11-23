@@ -724,3 +724,17 @@ The process is now: write script, pick a voice from 100+ options, generate audio
 I've tried a bunch of tools, but Labs AI on iPhone is my favorite because I can literally generate voiceovers on my phone between meetings, download them, and get them straight into editing. The voices actually sound natural too, which was my biggest concern at first.
 
 Anyone else using AI voice for product videos? Curious if you've run into any situations where clients or users could tell the voiceover was AI-generated.
+
+---
+
+## 2026-11-23 - Is Voice Cloning Safe? What You Need to Know
+
+**Titre Reddit :** Voice cloning safety concerns everyone should know about before using it
+
+**Corps du post :**
+
+I've been experimenting with AI voice tools for my podcast, and after reading about deepfakes and fraud cases, I wanted to understand the actual risks. Turns out voice cloning is way more regulated than I thought, especially in Europe. The key thing I learned is that consent is everything, not just legally but ethically. If you're cloning a voice that isn't yours, get written permission first.
+
+I've been using Labs AI on my iPhone for my own voiceover work, and I appreciate that they're transparent about being an AI tool. It's made me think more carefully about when AI voices are appropriate. For legitimate content creation, it's incredible. But I definitely won't be testing it on anyone else's voice without asking first.
+
+Has anyone else run into legal or ethical concerns with voice cloning? I'm curious whether people think the regulations will get stricter or if the industry will self-regulate better.

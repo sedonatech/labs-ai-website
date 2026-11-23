@@ -322,6 +322,11 @@ const relatedMap: Record<string, string[]> = {
     'how-to-make-youtube-videos-without-recording-voice',
     'voice-cloning-for-brands',
   ],
+  'voice-cloning-ethics': [
+    'voice-cloning-content-creators',
+    'voice-cloning-language-learning',
+    'what-is-voice-cloning',
+  ],
 }
 
 export function getRelatedSlugs(slug: string): string[] {

@@ -1081,6 +1081,24 @@ const faqs: Record<string, FAQ[]> = {
       answer: "Yes, Labs AI offers voice cloning technology, allowing you to record a sample of your own voice and generate unlimited voiceovers that sound like you. This builds brand consistency and personal connection across all your product demos.",
     },
   ],
+  'voice-cloning-ethics': [
+    {
+      question: "Can voice cloning be used to impersonate someone illegally?",
+      answer: "Yes, voice cloning can be misused for impersonation, fraud, and deepfakes. However, most jurisdictions are strengthening laws against fraudulent use. Platforms like Labs AI implement safeguards to prevent illegal activities, but users are responsible for complying with their local laws.",
+    },
+    {
+      question: "Do I need permission to clone someone's voice?",
+      answer: "In most jurisdictions with strong privacy laws (like the EU under GDPR), yes. Getting explicit, informed consent is both ethical and legally required in many regions. Even where not legally mandated, it's the responsible approach to voice cloning.",
+    },
+    {
+      question: "Is voice cloning legal?",
+      answer: "Voice cloning legality varies by region. The US has no federal law banning it, but fraud laws apply to misuse. The EU treats voice as protected data under GDPR. Always research your local regulations before using voice cloning commercially.",
+    },
+    {
+      question: "What are legitimate uses for voice cloning?",
+      answer: "Ethical voice cloning applications include creating content with AI narration, accessibility tools for people with speech disabilities, multilingual content creation, language learning, and maintaining consistent brand voices. Labs AI enables these applications for iOS users with its 100+ voices and cloning features.",
+    },
+  ],
 }
 
 export function getFaqsBySlug(slug: string): FAQ[] {
