@@ -327,6 +327,11 @@ const relatedMap: Record<string, string[]> = {
     'voice-cloning-language-learning',
     'what-is-voice-cloning',
   ],
+  'ai-voice-generator-iphone': [
+    'best-text-to-speech-app-ios',
+    'how-to-make-youtube-videos-without-recording-voice',
+    'voice-cloning-app-iphone',
+  ],
 }
 
 export function getRelatedSlugs(slug: string): string[] {

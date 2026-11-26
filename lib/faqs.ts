@@ -1099,6 +1099,24 @@ const faqs: Record<string, FAQ[]> = {
       answer: "Ethical voice cloning applications include creating content with AI narration, accessibility tools for people with speech disabilities, multilingual content creation, language learning, and maintaining consistent brand voices. Labs AI enables these applications for iOS users with its 100+ voices and cloning features.",
     },
   ],
+  'ai-voice-generator-iphone': [
+    {
+      question: "Is Labs AI really free for unlimited voice generation?",
+      answer: "Yes, Labs AI is completely free on iOS with no hidden paywalls or usage limits on the core text-to-speech and voice cloning features. ElevenLabs' business model focuses on providing powerful AI voice tools to creators without subscription friction.",
+    },
+    {
+      question: "Can I use AI-generated voice content for commercial projects?",
+      answer: "Most AI voice generator apps, including Labs AI, allow commercial use of generated audio. However, always review the app's terms of service. Some projects like YouTube monetization, podcasting, and digital products are explicitly permitted, though policies vary by platform.",
+    },
+    {
+      question: "How does voice cloning work on iPhone apps?",
+      answer: "Voice cloning analyzes samples of your voice (typically 1-3 minutes of audio) and trains an AI model to replicate your unique speech patterns, accent, and emotional delivery. Labs AI's voice cloning lets you create a personal voice model for consistent narration across projects.",
+    },
+    {
+      question: "What's the difference between Labs AI and other popular alternatives?",
+      answer: "Labs AI offers more languages (50+) and voices (100+) than most free alternatives, plus integrated voice cloning. While some competitors charge $10-15 monthly, Labs AI removes the paywall. Other apps excel in specific niches like podcast editing or audiobook formatting, but Labs AI balances breadth with accessibility.",
+    },
+  ],
 }
 
 export function getFaqsBySlug(slug: string): FAQ[] {
