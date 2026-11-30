@@ -332,6 +332,11 @@ const relatedMap: Record<string, string[]> = {
     'how-to-make-youtube-videos-without-recording-voice',
     'voice-cloning-app-iphone',
   ],
+  'text-to-speech-for-instagram-stories': [
+    'ai-voice-for-tiktok-reels-shorts',
+    'ai-voice-for-storytelling',
+    'text-to-speech-for-instagram',
+  ],
 }
 
 export function getRelatedSlugs(slug: string): string[] {

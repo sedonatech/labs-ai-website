@@ -754,3 +754,17 @@ What sold me: the voice quality is actually natural-sounding (not robotic), it h
 I've been using it for about a week to generate voiceovers for a small faceless YouTube channel I'm testing, and the turnaround time is instant. No subscription, no credit card required. The only real limitation is you need internet to generate audio, which is pretty standard.
 
 Has anyone else tried AI voice generators on mobile? Curious if you've had better or worse experiences with other apps, or if you're concerned about using AI-generated content on YouTube.
+
+---
+
+## 2026-11-30 - How to Add AI Voice to Instagram Stories
+
+**Titre Reddit :** Just discovered you can add AI voiceovers to Instagram Stories directly from your iPhone
+
+**Corps du post :**
+
+So I've been manually recording voiceovers for my Instagram Stories for way too long, and I finally figured out a way better workflow. You can generate text-to-speech audio on your phone using Labs AI (it's free and has like 100+ voices), export it as an MP3, then import it directly into your Instagram Stories through the music/audio feature.
+
+The whole thing takes maybe 5 minutes per story. I'm using it for my product updates and it sounds way more professional than my recorded voice at 7am. You can also clone your own voice if you want to stay consistent, which is kinda wild.
+
+Anyone else doing voiceovers for Stories? What's your preferred method? I'm curious if people are using other approaches or if most folks just stick with Instagram's built-in voice options.

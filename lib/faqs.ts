@@ -1117,6 +1117,24 @@ const faqs: Record<string, FAQ[]> = {
       answer: "Labs AI offers more languages (50+) and voices (100+) than most free alternatives, plus integrated voice cloning. While some competitors charge $10-15 monthly, Labs AI removes the paywall. Other apps excel in specific niches like podcast editing or audiobook formatting, but Labs AI balances breadth with accessibility.",
     },
   ],
+  'text-to-speech-for-instagram-stories': [
+    {
+      question: "Can I use copyrighted music with my Instagram Story voiceover?",
+      answer: "Instagram's algorithm can detect copyrighted music. When adding your AI voiceover, ensure any background music is either royalty-free, properly licensed, or Instagram-approved. Your generated voiceover itself is original content and free to use. If you want to add licensed music, use Instagram's built-in music library which offers unlimited copyright-free options.",
+    },
+    {
+      question: "Will my Instagram Stories voiceover work on all devices and regions?",
+      answer: "Yes, your audio file will play on all iOS and Android devices viewing your Stories. However, some regions may have different audio import options in Instagram. If you can't find the audio import feature, your Instagram app may need updating, or that feature might not be available in your region. Using Labs AI ensures your audio is in a universal format compatible everywhere.",
+    },
+    {
+      question: "How long can my Instagram Story voiceover be?",
+      answer: "Instagram Stories automatically expire after 24 hours and have a maximum length of 15 seconds per clip. However, you can post multiple consecutive Stories, each with their own voiceover, to tell longer narratives. Labs AI has no length restrictions for generating text, so create your full script and split it across multiple Story clips as needed.",
+    },
+    {
+      question: "Can I edit my voiceover after adding it to Instagram Stories?",
+      answer: "Once you've posted your Story, you cannot edit the voiceover directly within Instagram. However, you can delete and repost. If you need to make changes, regenerate the voiceover in Labs AI, export it again, and create a new Story post. This is why testing your audio before posting is essential.",
+    },
+  ],
 }
 
 export function getFaqsBySlug(slug: string): FAQ[] {
