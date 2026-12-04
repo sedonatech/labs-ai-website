@@ -1135,6 +1135,24 @@ const faqs: Record<string, FAQ[]> = {
       answer: "Once you've posted your Story, you cannot edit the voiceover directly within Instagram. However, you can delete and repost. If you need to make changes, regenerate the voiceover in Labs AI, export it again, and create a new Story post. This is why testing your audio before posting is essential.",
     },
   ],
+  'podcast-without-microphone': [
+    {
+      question: "Will listeners be able to tell my podcast uses AI voice?",
+      answer: "Modern AI voices are virtually indistinguishable from human speakers. Labs AI's voices use advanced neural models trained on thousands of hours of professional voice talent. Most listeners won't notice unless you tell them, and many audiences actually prefer the consistency and clarity of AI-generated audio.",
+    },
+    {
+      question: "Can I use AI voice for monetized podcasts?",
+      answer: "Absolutely. Major podcast platforms (Spotify, Apple Podcasts, Anchor) allow AI-generated content. The key is creating valuable content, not how the voice is produced. Many monetized podcasts use AI voice technology without disclosing it because quality is so high.",
+    },
+    {
+      question: "How much does it cost to launch an AI podcast?",
+      answer: "Labs AI is completely free on iOS. Your only costs are podcast hosting (free on Anchor/Spotify for Podcasters) and optional music licensing. Total first-year investment can be under $50, compared to $500-2000 for traditional podcasting setup.",
+    },
+    {
+      question: "Can I clone my own voice for my podcast?",
+      answer: "Yes. Labs AI includes voice cloning features that let you create a custom AI voice based on a sample of your voice. This gives you a unique sonic identity while maintaining all the benefits of AI-generated audio (consistency, quality, scalability).",
+    },
+  ],
 }
 
 export function getFaqsBySlug(slug: string): FAQ[] {

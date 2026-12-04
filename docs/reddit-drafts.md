@@ -768,3 +768,17 @@ So I've been manually recording voiceovers for my Instagram Stories for way too 
 The whole thing takes maybe 5 minutes per story. I'm using it for my product updates and it sounds way more professional than my recorded voice at 7am. You can also clone your own voice if you want to stay consistent, which is kinda wild.
 
 Anyone else doing voiceovers for Stories? What's your preferred method? I'm curious if people are using other approaches or if most folks just stick with Instagram's built-in voice options.
+
+---
+
+## 2026-12-04 - How to Launch a Podcast Without a Microphone in 2026
+
+**Titre Reddit :** Started my podcast entirely from my iPhone using AI voice, no expensive mic needed
+
+**Corps du post :**
+
+Been wanting to launch a podcast for ages but kept getting stuck on gear. Finally tried using text-to-speech on my phone instead of recording myself and honestly it's been a game changer. The audio quality is clean, consistent, and I can batch record episodes in like 10 minutes instead of spending hours recording and editing. No background noise issues, no worrying about mic technique, just write the script and let the AI handle it.
+
+Using Labs AI on iOS and the whole workflow is: write script → paste into app → pick voice → download audio → upload to Anchor. The voices sound genuinely professional now, nothing like the robotic stuff from a few years ago. Already published 8 episodes and the engagement is solid.
+
+Anyone else doing podcast without traditional recording setup? What made you switch or start this way?
