@@ -1153,6 +1153,24 @@ const faqs: Record<string, FAQ[]> = {
       answer: "Yes. Labs AI includes voice cloning features that let you create a custom AI voice based on a sample of your voice. This gives you a unique sonic identity while maintaining all the benefits of AI-generated audio (consistency, quality, scalability).",
     },
   ],
+  'ai-voice-for-motivation-content': [
+    {
+      question: "Can AI voice sound authentic enough for motivation content?",
+      answer: "Yes, modern AI voices like those in Labs AI sound highly natural and can convey emotional nuance. The key is selecting the right voice personality for your content and writing scripts with compelling emotion built in. Audiences respond to authentic storytelling first, and professional AI narration delivers that consistently.",
+    },
+    {
+      question: "Will YouTube detect my content as AI-generated?",
+      answer: "YouTube's policies don't prohibit AI-generated voiceovers. What matters is disclosing material that could mislead viewers about its nature. For motivation content clearly labeled as inspirational or educational, AI voice is widely accepted. Many top motivation channels use AI voice without issue.",
+    },
+    {
+      question: "How much time can I save using AI voice for motivation videos?",
+      answer: "Most creators save 2-4 hours per video by eliminating recording, editing, and re-recording voiceovers. Script writing remains the main time investment, but narration generation takes seconds. For channels publishing multiple videos weekly, this compounds to dozens of hours saved monthly.",
+    },
+    {
+      question: "What makes Labs AI ideal for motivation creators specifically?",
+      answer: "Labs AI offers 100+ voices, voice cloning, and 50+ languages all free on iOS. This gives motivation creators unlimited creative flexibility, the ability to build a signature sound through voice cloning, and the ability to reach global audiences without hiring talent or managing software subscriptions.",
+    },
+  ],
 }
 
 export function getFaqsBySlug(slug: string): FAQ[] {

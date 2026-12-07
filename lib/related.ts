@@ -342,6 +342,14 @@ const relatedMap: Record<string, string[]> = {
     'ai-voice-for-storytelling',
     'best-text-to-speech-app-ios',
   ],
+  'ai-voice-for-motivation-content': [
+    'ai-voice-for-self-help-content',
+    'ai-voice-for-storytelling',
+    'faceless-youtube-channel-guide',
+    'how-to-make-youtube-videos-without-recording-voice',
+    'voice-cloning-content-creators',
+    'text-to-speech-for-book-summaries',
+  ],
 }
 
 export function getRelatedSlugs(slug: string): string[] {

@@ -782,3 +782,17 @@ Been wanting to launch a podcast for ages but kept getting stuck on gear. Finall
 Using Labs AI on iOS and the whole workflow is: write script → paste into app → pick voice → download audio → upload to Anchor. The voices sound genuinely professional now, nothing like the robotic stuff from a few years ago. Already published 8 episodes and the engagement is solid.
 
 Anyone else doing podcast without traditional recording setup? What made you switch or start this way?
+
+---
+
+## 2026-12-07 - How Motivation Creators Use AI Voice on YouTube
+
+**Titre Reddit :** Using AI voice for my motivation YouTube channel cut my production time in half
+
+**Corps du post :**
+
+I've been running a small motivation channel for about 8 months, and I was spending way too much time recording voiceovers. Some takes took 20+ tries to get the emotional delivery right, then editing them all together was a mess. Recently switched to Labs AI and honestly it's been a game changer.
+
+Instead of spending 2-3 hours per video on voiceover, I'm now doing it in like 10 minutes. I write the script, pick a voice from their library, and it generates the narration immediately. The voices actually sound natural and I can choose different personalities depending on the vibe I'm going for. They also have voice cloning which I've been experimenting with to keep my channel feeling consistent.
+
+The best part is it's free on iOS, so no additional software costs. I can literally script and generate narration from my phone. Has anyone else here tried AI voice for content creation? I'm curious if other creators in the motivation space are doing something similar or if there's something I'm missing about keeping it authentic.
