@@ -350,6 +350,16 @@ const relatedMap: Record<string, string[]> = {
     'voice-cloning-content-creators',
     'text-to-speech-for-book-summaries',
   ],
+  'text-to-speech-german': [
+    'ai-voice-for-audiobooks',
+    'faceless-youtube-channel-guide',
+    'how-to-make-a-podcast-with-ai-voice',
+    'text-to-speech-spanish',
+    'text-to-speech-french',
+    'voice-cloning-app-iphone',
+    'best-text-to-speech-app-ios',
+    'how-to-make-youtube-videos-without-recording-voice',
+  ],
 }
 
 export function getRelatedSlugs(slug: string): string[] {
