@@ -360,6 +360,16 @@ const relatedMap: Record<string, string[]> = {
     'best-text-to-speech-app-ios',
     'how-to-make-youtube-videos-without-recording-voice',
   ],
+  'how-creators-use-ai-voice-2026': [
+    'how-to-make-youtube-videos-without-recording-voice',
+    'voice-cloning-content-creators',
+    'faceless-youtube-channel-guide',
+    'how-to-make-a-podcast-with-ai-voice',
+    'multilingual-content-creation-ai',
+    'ai-voice-for-explainer-videos',
+    'ai-voice-for-tiktok-reels-shorts',
+    'how-to-pick-ai-voice',
+  ],
 }
 
 export function getRelatedSlugs(slug: string): string[] {
