@@ -826,3 +826,17 @@ Now I script in Google Docs, paste into Labs AI on my iPhone while commuting, do
 The voice variety is wild too. I use different voices for different video series, so each playlist has its own sonic identity. Some videos I clone my own voice just to keep that personal touch while maintaining scale.
 
 Anyone else doing this? How many languages are you experimenting with for international reach?
+
+---
+
+## 2026-12-17 - How to Create Audio WhatsApp Status Updates with AI
+
+**Titre Reddit :** Just discovered you can create WhatsApp audio status with AI voice in 60 seconds
+
+**Corps du post :**
+
+Been using this workflow for a few weeks now and it's genuinely a game-changer. Instead of recording myself or typing long messages for status updates, I just write what I want to say, convert it to speech with Labs AI on my phone, and upload the audio file directly to WhatsApp. Takes maybe a minute, tops.
+
+The voice quality is actually really good, way better than I expected from a free app. I've been using it for fitness tips and announcements, and people seem way more engaged with audio status than they did with text. Plus, you can pick from a bunch of different voices and languages, so it doesn't sound robotic or generic.
+
+Anyone else doing something similar, or is this new to most people? I'm curious if there are other creative ways to use this beyond status updates.

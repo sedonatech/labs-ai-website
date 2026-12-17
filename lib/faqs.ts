@@ -1207,6 +1207,24 @@ const faqs: Record<string, FAQ[]> = {
       answer: "Labs AI supports 50+ languages including Spanish, French, German, Mandarin, Portuguese, Arabic, Japanese, and many others. This makes it incredibly easy to create multilingual content and reach global audiences without hiring translators or voice actors.",
     },
   ],
+  'text-to-speech-for-whatsapp-status': [
+    {
+      question: "Can I use a voice clone for my WhatsApp status?",
+      answer: "Yes. Labs AI includes voice cloning, which lets you create a custom voice based on your own recording. This is perfect for maintaining brand consistency across all your audio WhatsApp status updates.",
+    },
+    {
+      question: "What audio formats does WhatsApp accept for status?",
+      answer: "WhatsApp accepts MP3, AAC, OGG, and WAV formats. Labs AI exports high-quality MP3 files that work seamlessly with WhatsApp, so you won't have compatibility issues.",
+    },
+    {
+      question: "Is Labs AI really free?",
+      answer: "Yes, Labs AI is completely free on iOS with no premium tier required. You get access to 100+ voices, 50+ languages, and voice cloning at no cost.",
+    },
+    {
+      question: "How long can my audio WhatsApp status be?",
+      answer: "WhatsApp status audio can be as long as you want, but keep it under 60 seconds for best engagement. Users are more likely to listen to short, punchy audio messages.",
+    },
+  ],
 }
 
 export function getFaqsBySlug(slug: string): FAQ[] {

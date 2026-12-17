@@ -370,6 +370,15 @@ const relatedMap: Record<string, string[]> = {
     'ai-voice-for-tiktok-reels-shorts',
     'how-to-pick-ai-voice',
   ],
+  'text-to-speech-for-whatsapp-status': [
+    'ai-voice-for-motivation-content',
+    'text-to-speech-for-instagram-stories',
+    'send-voice-message-whatsapp-without-recording',
+    'how-creators-use-ai-voice-2026',
+    'best-text-to-speech-app-ios',
+    'voice-cloning-app-iphone',
+    'text-to-speech-for-social-media',
+  ],
 }
 
 export function getRelatedSlugs(slug: string): string[] {
